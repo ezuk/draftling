@@ -26,6 +26,10 @@ in the git log.
   picture used to come up shifted to the right; the firmware now sets
   up the display in a way that suits both boards.
 
+- **English (Colemak) keyboard layout.** Open Settings -> Keyboard ->
+  Active layouts to enable Colemak (CM). Ctrl and Alt shortcuts follow
+  the Colemak letters. Caps Lock still toggles capitals.
+
 ### Changed
 
 - **Anti-aliased text is off by default on low-resolution color
@@ -37,6 +41,10 @@ in the git log.
   kept.
 
 ### Fixed
+
+- **Bluetooth typing on the ZSA Wireless Voyager.** Draftling finds
+  the keyboard input even when a device offers more than ten Bluetooth
+  services. It reuses the saved pairing when reconnecting.
 
 - **Linux: no more crash when a maximized or fullscreen window is
   resized under Wayland.** Draftling kept drawing at the old size for a
